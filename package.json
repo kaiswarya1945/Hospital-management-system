@@ -1,0 +1,27 @@
+{
+  "name": "smart-hospital-management",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smart Hospital Management System (SHMS) — Frontend monorepo and MongoDB persistence layer (no backend)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:patient": "npm run dev --workspace=@shms/patient-web",
+    "dev:doctor": "npm run dev --workspace=@shms/doctor-web",
+    "dev:admin": "npm run dev --workspace=@shms/admin-web",
+    "build": "npm run build --workspace=@shms/patient-web && npm run build --workspace=@shms/doctor-web && npm run build --workspace=@shms/admin-web",
+    "build:patient": "npm run build --workspace=@shms/patient-web",
+    "build:doctor": "npm run build --workspace=@shms/doctor-web",
+    "build:admin": "npm run build --workspace=@shms/admin-web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "npm run test --workspaces --if-present",
+    "db:validate": "node infra/mongo-init/validate-schema.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
