@@ -18,10 +18,14 @@
     "typecheck": "npm run typecheck --workspaces --if-present",
     "lint": "eslint .",
     "test": "npm run test --workspaces --if-present",
-    "db:validate": "node infra/mongo-init/validate-schema.mjs"
+    "db:validate": "node infra/mongo-init/validate-schema.mjs",
+    "test:e2e": "playwright test"
   },
   "engines": {
     "node": ">=20.0.0",
     "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
   }
 }
