@@ -51,7 +51,7 @@ services:
   patient-web:
     build:
       context: .
-      dockerfile: apps/patient-web/Dockerfile
+      dockerfile: frontend/patient/patient-web/Dockerfile
       args:
         VITE_API_MODE: ${VITE_API_MODE:-demo}
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080/api/v1}
@@ -68,7 +68,7 @@ services:
   doctor-web:
     build:
       context: .
-      dockerfile: apps/doctor-web/Dockerfile
+      dockerfile: frontend/doctor/doctor-web/Dockerfile
       args:
         VITE_API_MODE: ${VITE_API_MODE:-demo}
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080/api/v1}
@@ -85,7 +85,7 @@ services:
   admin-web:
     build:
       context: .
-      dockerfile: apps/admin-web/Dockerfile
+      dockerfile: frontend/admin/admin-web/Dockerfile
       args:
         VITE_API_MODE: ${VITE_API_MODE:-demo}
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080/api/v1}

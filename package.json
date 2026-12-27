@@ -5,7 +5,7 @@
   "description": "Smart Hospital Management System (SHMS) — Frontend monorepo and MongoDB persistence layer (no backend)",
   "workspaces": [
     "packages/*",
-    "apps/*"
+    "frontend/*/*"
   ],
   "scripts": {
     "dev:patient": "npm run dev --workspace=@shms/patient-web",
